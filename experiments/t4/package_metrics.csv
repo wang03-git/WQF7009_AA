@@ -1,0 +1,8 @@
+Library,Metric,Score,Meaning,Version,Rows
+BEExAI,Comprehensiveness,9.114102080296766,Load shift after removing top group,0.0.6,192
+BEExAI,Sufficiency,2.1359212688435636,Load error keeping top group,0.0.6,192
+BEExAI,Complexity,0.18484365940093994,Entropy per group,0.0.6,192
+BEExAI,Sparseness,0.5061555504798889,Raw magnitude Gini,0.0.6,192
+XAIB,Sparsity,0.5054757208094015,Batch-normalised Gini,0.4.0,192
+XAIB,OtherDisagreement,0.03746626518446777,Shapley vs deletion mean L2,0.4.0,192
+XAIB,Self disagreement,0.0,Same explanation twice,0.4.0,192

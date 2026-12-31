@@ -1,0 +1,18 @@
+Check,Value
+Delete strongest |shift|,9.11410213823107
+Delete random |shift|,3.8725367577295753
+Keep strongest |error|,2.1359212949310833
+Top share of absolute attribution,0.7894084240302736
+Top group retained at 25% glazing,1.0
+Mean L1 attribution change,3.0391298607623507
+Queries with an option,1.0
+Queries with three options,1.0
+Model validity per returned option,1.0
+Simulator validity per returned option,0.9777777777777777
+Queries with a confirmed option,1.0
+Mean distance,0.6666666666666666
+Mean number of edits,1.6666666666666667
+Within-list diversity,0.6666666666666664
+Cooling increases,0.07222222222222222
+Window group ranks first among covered plans,0.0
+Grid membership and fixed fields preserved,1.0

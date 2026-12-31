@@ -1,0 +1,7 @@
+Tsanas, A. & Xifara, A. (2012). Energy Efficiency. UCI Machine Learning Repository.
+https://doi.org/10.24432/C51307
+https://archive.ics.uci.edu/static/public/242/energy+efficiency.zip
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Unmodified archive and original workbook. Y1 heating load is the regression target.
+0089fcffc1415e41e2ff63730cca5280efe54fc43d722dfde1b0aaa808e35dc4  ENB2012_data.xlsx
+499441eee27929a4b00417f58fd8c63c9cc14b8a71520cd0dd27fcb626738351  energy_efficiency.zip

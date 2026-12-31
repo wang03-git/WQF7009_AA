@@ -1,0 +1,2 @@
+mean_L2,mean_row_RMSE,pooled_RMSE,positive_gradients,test_n,linear_shift_sd,placebo_975_sd,positive_projections,pairs,min_change,mean_change,max_change,control_low,control_high,control_at_least_as_high
+0.03746626518446777,0.021631158289782373,0.025789715491391006,192,192,0.2555804817252249,0.10655026869824356,60,60,1.6356460416659662,2.6196792796778783,3.6028722356361342,0.0,1.0,0.506

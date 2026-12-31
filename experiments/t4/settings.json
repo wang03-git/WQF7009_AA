@@ -1,0 +1,69 @@
+{
+  "env": {
+    "seed": 709,
+    "python": "3.13.18",
+    "device": "cuda",
+    "gpu": "Tesla T4",
+    "cuda": "13.0",
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "matplotlib": "3.10.0",
+      "openpyxl": "3.1.5",
+      "scikit-learn": "1.6.1",
+      "beexai": "0.0.6",
+      "xai-benchmark": "0.4.0",
+      "cascade-ml": "0.18.0"
+    },
+    "xaib_revision": "e5770ca244b0f0ee5cc941e1086b3ff22a3a5d28"
+  },
+  "source": "https://archive.ics.uci.edu/static/public/242/energy+efficiency.zip",
+  "sha256": "0089fcffc1415e41e2ff63730cca5280efe54fc43d722dfde1b0aaa808e35dc4",
+  "inputs": [
+    "X1",
+    "X2",
+    "X3",
+    "X4",
+    "X5",
+    "X7",
+    "X6_2",
+    "X6_3",
+    "X6_4",
+    "X6_5",
+    "X8_0",
+    "X8_1",
+    "X8_2",
+    "X8_3",
+    "X8_4",
+    "X8_5"
+  ],
+  "mean": [
+    0.7641666666666668,
+    671.7083333333334,
+    318.5,
+    176.60416666666666,
+    5.25,
+    0.234375
+  ],
+  "scale": [
+    0.1057085878987869,
+    88.02874964401624,
+    43.598069529127855,
+    45.136535729261375,
+    1.75,
+    0.13313380252587997
+  ],
+  "target_mean": 22.295796874999997,
+  "target_sd": 10.062043334895929,
+  "best_epoch": 91,
+  "architecture": [
+    16,
+    64,
+    32,
+    1
+  ],
+  "activation": "SiLU",
+  "target": "Y1",
+  "query": 626
+}
